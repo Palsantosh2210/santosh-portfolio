@@ -1,0 +1,16 @@
+# Santosh Pal
+
+> Java Full Stack Developer and freelancer building secure fintech APIs, React web apps and Android apps. Available for freelance projects and full-time roles.
+
+## Main pages
+- [Portfolio](https://santosh-portfolio-two.vercel.app/): Projects, skills and client work
+- [GitHub](https://github.com/Palsantosh2210): Source code and repositories
+
+## Skills
+- Backend: Java, Spring Boot, REST APIs, fintech and payments
+- Frontend: React, Vite
+- Mobile: Android
+
+## Contact
+- Email: palsantosh2210@gmail.com
+- LinkedIn: https://www.linkedin.com/in/santosh-pal-62300b222
