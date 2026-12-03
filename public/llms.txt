@@ -7,9 +7,13 @@
 - [GitHub](https://github.com/Palsantosh2210): Source code and repositories
 
 ## Skills
-- Backend: Java, Spring Boot, REST APIs, fintech and payments
-- Frontend: React, Vite
-- Mobile: Android
+- Backend: Java, Spring Boot, Spring MVC, Hibernate, REST and SOAP APIs, JWT, RSA/AES encryption, Oracle, PostgreSQL
+- Frontend: React, JavaScript, HTML, CSS
+- Mobile: Android (Java), Firebase
+- Tools: Maven, Git, GitLab, SonarQube, Nexus
+
+## Experience
+- Software Developer, Yalamanchili Payments and Cards (Jan 2025 to present): 90+ REST and SOAP APIs, schedulers and UPI dispute flows for four banking clients
 
 ## Contact
 - Email: palsantosh2210@gmail.com

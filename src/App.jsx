@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { payload } from "../shared/payload.js";
-import { profile, modes, stats, services, freelanceWork, projects, experience, skills, proof } from "./data.js";
+import { profile, modes, stats, services, freelanceWork, bankingWork, projects, experience, skills, proof } from "./data.js";
 
 // Sample-response box. The stack wraps to the box width automatically (no character limit),
 // and every skill comes from the same list the live endpoint returns.
@@ -103,7 +103,19 @@ export default function App() {
             {freelanceWork.quote && <blockquote>{freelanceWork.quote}</blockquote>}
           </article>
 
-          <h2 className="gap">Projects</h2>
+          <h2 className="gap">Banking platform systems (Yalamanchili)</h2>
+          <div className="grid3">
+            {bankingWork.map((p) => (
+              <article key={p.n}>
+                <span className="tag bk">{p.bank}</span>
+                <h3>{p.n}</h3>
+                <p>{p.d}</p>
+                <ul className="chips">{p.s.map((x) => <li key={x}>{x}</li>)}</ul>
+              </article>
+            ))}
+          </div>
+
+          <h2 className="gap">Personal &amp; academic projects</h2>
           <div className="grid3">
             {projects.map((p) => (
               <article key={p.n}>
@@ -131,7 +143,7 @@ export default function App() {
             {Object.entries(skills).map(([k, v]) => (
               <div key={k} className="sk"><h3>{k}</h3><ul className="chips">{v.map((x) => <li key={x}>{x}</li>)}</ul></div>
             ))}
-            <h2 className="gap">Recognition</h2>
+            <h2 className="gap">Education and recognition</h2>
             <ul className="plain">{proof.map((x) => <li key={x}>{x}</li>)}</ul>
           </div>
         </section>
